@@ -2,7 +2,7 @@
 
 A collection of AI agent skills for working with the Blockscout ecosystem — blockchain explorers, APIs, and supporting services.
 
-Each skill is a self-contained directory of structured instructions and helper scripts that give an AI agent domain expertise in a specific area. Skills follow the markdown-based format compatible with Claude Code, Codex, Cursor, OpenClaw, Claude Cowork, and other agents that support skill/instruction loading.
+Each skill is a self-contained directory of structured instructions and helper scripts that give an AI agent domain expertise in a specific area. Skills follow the markdown-based format compatible with Claude Code, Codex, Cursor, OpenClaw, Claude Cowork, 1and other agents that support skill/instruction loading.
 
 ## Skills
 
